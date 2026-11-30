@@ -1,0 +1,9 @@
+# QBJS, fetched by build-itch.mjs
+/.cache
+
+# Output
+/build-itch
+
+# OS
+.DS_Store
+Thumbs.db

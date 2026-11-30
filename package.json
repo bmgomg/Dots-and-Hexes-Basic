@@ -1,0 +1,12 @@
+{
+	"name": "dots-and-hexes-basic",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"build:itch": "node build-itch.mjs"
+	}
+}
